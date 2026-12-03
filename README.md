@@ -1,9 +1,17 @@
-# My Restaurant Project
+## Restaurant Ordering and Order Tracking System
 
 A simple restaurant web application where users can browse the menu, add items to the cart, place orders, and track them. Admins can manage kitchen orders.
 
+## Technologies Used
+- React.js
+- Node.js
+- Express.js
+- MySQL
+- Bootstrap
+- JavaScript
+
 ## Features
-- Login Page for customer and Admin
+- Login page for customers and admins
 - Home page with image carousel and introduction
 - Menu page with dishes, drinks, and desserts
 - Cart system with dynamic total price
@@ -17,7 +25,7 @@ A simple restaurant web application where users can browse the menu, add items t
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/42230460-MohammadAhmad/Advanced-Project1.git
+git clone https://github.com/MohamadAhmad-dev/restaurant-order-tracking-system.git
    
 ```
 ## Screenshots
