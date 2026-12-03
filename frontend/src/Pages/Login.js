@@ -1,4 +1,3 @@
-// src/Pages/Login.js
 import React, { useState, useContext } from "react";
 import { AuthContext } from "../Context/AuthContext";
 
@@ -10,7 +9,7 @@ function Login() {
 
   const handleSubmit = async (e) => {
   e.preventDefault();
-  setError(""); // reset previous error
+  setError("");
 
   const success = await login(email, password); // wait for login to finish
   if (!success) setError("Invalid email or password"); // show error message

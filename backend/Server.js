@@ -8,9 +8,8 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// =======================
 // MYSQL CONNECTION
-// =======================
+
 const db = mysql.createConnection({
   host: "localhost",
   user: "root",
@@ -26,9 +25,8 @@ db.connect((err) => {
   }
 });
 
-// =======================
 // LOGIN
-// =======================
+
 app.post("/login", (req, res) => {
   const { email, password } = req.body;
   const q = "SELECT id, email, role FROM users WHERE email = ? AND password = ?";
@@ -40,9 +38,8 @@ app.post("/login", (req, res) => {
   });
 });
 
-// =======================
 // CREATE ORDER
-// =======================
+
 app.post("/orders", (req, res) => {
   const { user_id, items, total } = req.body;
 
@@ -61,9 +58,8 @@ app.post("/orders", (req, res) => {
   });
 });
 
-// =======================
 // GET ALL ORDERS
-// =======================
+
 app.get("/orders", (req, res) => {
   const q1 = `
     SELECT o.id, o.status, o.total, o.created_at,
@@ -93,9 +89,8 @@ app.get("/orders", (req, res) => {
   });
 });
 
-// =======================
 // UPDATE ORDER
-// =======================
+
 app.put("/orders/:id", (req, res) => {
   const { status } = req.body;
   const { id } = req.params;
@@ -107,9 +102,8 @@ app.put("/orders/:id", (req, res) => {
   });
 });
 
-// =======================
 // DELETE ORDER
-// =======================
+
 app.delete("/orders/:id", (req, res) => {
   const { id } = req.params;
 
@@ -120,7 +114,6 @@ app.delete("/orders/:id", (req, res) => {
   });
 });
 
-// =======================
 app.listen(5000, () => {
   console.log("Backend running on http://localhost:5000");
 });

@@ -1,5 +1,5 @@
 import React from "react";
-//Footer Section for all pages 
+
 function Footer() {
   return (
     <footer className="bg-dark text-white text-center py-3 mt-auto">
